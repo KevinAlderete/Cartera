@@ -5,15 +5,23 @@
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>Cartera - Gestión de Cartera</title>
+		<meta name="description" content="Cartera - Gestión de Cartera" />
+		<meta name="robots" content="index, follow" />
+		<meta name="keywords" content="Cartera, Gestión de Cartera, Finanzas, Inversiones" />
+		<meta name="author" content="Kevin Alderete" />
+		<meta name="google-bot" content="index, follow" />
+		<meta name="bingbot" content="index, follow" />
+		<meta name="yandex-bot" content="index, follow" />
+
 	</head>
 	<body>
 		<slot />
 	</body>
 </html>
 
-<style>
+<style is:global>
+	@import "tailwindcss";
 	html,
 	body {
 		margin: 0;
